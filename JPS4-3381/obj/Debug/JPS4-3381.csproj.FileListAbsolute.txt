@@ -1,0 +1,8 @@
+C:\Users\UCLABRED00\Documents\JPS4-3381\JPS4-3381\bin\Debug\JPS4-3381.exe.config
+C:\Users\UCLABRED00\Documents\JPS4-3381\JPS4-3381\bin\Debug\JPS4-3381.exe
+C:\Users\UCLABRED00\Documents\JPS4-3381\JPS4-3381\bin\Debug\JPS4-3381.pdb
+C:\Users\UCLABRED00\Documents\JPS4-3381\JPS4-3381\obj\Debug\JPS4-3381.csproj.AssemblyReference.cache
+C:\Users\UCLABRED00\Documents\JPS4-3381\JPS4-3381\obj\Debug\JPS4-3381.csproj.CoreCompileInputs.cache
+C:\Users\UCLABRED00\Documents\JPS4-3381\JPS4-3381\obj\Debug\JPS4-3381.exe
+C:\Users\UCLABRED00\Documents\JPS4-3381\JPS4-3381\obj\Debug\JPS4-3381.pdb
+C:\Users\UCLABRED00\Documents\JPS4-3381\JPS4-3381\obj\Debug\JPS4-3381.exe.config
